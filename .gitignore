@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.local
+node_modules/
+dist/
+build/
+.next/
+coverage/
+.DS_Store
+.pytest_cache/
+.idea/
+.vscode/
